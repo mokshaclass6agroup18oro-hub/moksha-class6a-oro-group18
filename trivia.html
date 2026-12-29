@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heritage Trivia Salon — Traditional Telangana Festivals Hub</title>
+    <meta
+      name="description"
+      content="Test your knowledge of Bathukamma wildflowers, Bonalu history, Medaram Jatara, and Telangana harvest kitchens in this interactive quiz."
+    />
+    <meta property="og:title" content="Heritage Trivia Salon — Traditional Telangana Festivals Hub" />
+    <meta
+      property="og:description"
+      content="Test your knowledge of Bathukamma wildflowers, Bonalu history, Medaram Jatara, and Telangana harvest kitchens in this interactive quiz."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="index.html">Telangana Festivals Hub</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="festivals.html">Festivals</a>
+          <a class="nav-link" href="trivia.html" aria-current="page">Trivia</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-primary" href="festivals.html">Explore Almanac</a>
+          <button
+            type="button"
+            class="nav-toggle"
+            data-nav-toggle
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Open navigation menu"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mobile-menu" data-mobile-menu aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="festivals.html">Festivals</a>
+        <a href="trivia.html" aria-current="page">Trivia</a>
+        <a href="about.html">About</a>
+        <a class="btn btn-primary" href="festivals.html">Explore Almanac</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <span class="kicker">Reader Quiz &amp; Field Notes</span>
+          <h1 class="page-hero__title">The Heritage Trivia Salon</h1>
+          <p class="page-hero__lead">
+            Choose a topic deck below to explore Telangana’s floral lore, monsoon rituals, tribal pilgrimages, and seasonal sweets. Each answer reveals a brief curator’s note.
+          </p>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="container">
+          <div class="tablist" role="tablist" aria-label="Quiz topic decks">
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" tabindex="0" data-deck-tab="all">
+              All Traditions (10)
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-deck-tab="bathukamma">
+              Bathukamma &amp; Flora (5)
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-deck-tab="bonalu">
+              Bonalu &amp; History (5)
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-deck-tab="jataras">
+              Jataras &amp; Harvest (5)
+            </button>
+          </div>
+
+          <div class="trivia-layout">
+            <div class="quiz-card" data-quiz-app>
+              <div class="quiz-topbar">
+                <span class="meta-line tabular" data-quiz-counter>Question 1 of 10</span>
+                <span class="kicker" style="margin-bottom: 0;" data-quiz-topic>Bathukamma &amp; Flora</span>
+              </div>
+
+              <div class="quiz-progress-track" aria-hidden="true">
+                <div class="quiz-progress-fill" data-quiz-progress></div>
+              </div>
+
+              <div class="quiz-stage" data-quiz-stage>
+                <p class="prose">Loading questions...</p>
+              </div>
+            </div>
+
+            <aside class="trivia-sidebar" aria-label="Quiz ledger and quick notes">
+              <div class="ledger-block">
+                <h3>Session Ledger</h3>
+                <dl class="ledger-dl">
+                  <div>
+                    <dt>Active Deck</dt>
+                    <dd data-ledger-deck>All Traditions</dd>
+                  </div>
+                  <div>
+                    <dt>Current Score</dt>
+                    <dd class="tabular" data-ledger-score>0 / 10</dd>
+                  </div>
+                  <div>
+                    <dt>Best Recorded</dt>
+                    <dd class="tabular" data-ledger-best>0%</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="ledger-block">
+                <span class="kicker">Curator’s Desk</span>
+                <h3>Did You Know?</h3>
+                <div class="fact-card">
+                  <p class="fact-card__q" data-fieldnote-q>
+                    Why do Bathukamma songs rarely rely on written books?
+                  </p>
+                  <p class="fact-card__a" data-fieldnote-a>
+                    For generations, grandmothers and young women taught verses orally while sitting together arranging petals. Singing in circles keeps local dialects, rhymes, and seasonal memory alive.
+                  </p>
+                </div>
+                <div style="margin-top: 0.9rem;">
+                  <button type="button" class="btn-text" data-fieldnote-next>Read another note</button>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-brand__title">Traditional Telangana Festivals Hub</div>
+            <p>
+              An editorial cultural magazine celebrating Telangana’s living calendar, folk songs, seasonal cuisine, and shared civic warmth.
+            </p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="festivals.html">Festivals</a>
+            <a href="trivia.html">Trivia</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-colophon">
+          <div class="equal-credit equal-credit--centered" aria-label="Equal project credits">
+            <span class="equal-credit__item">CMR School, Kundapally</span>
+            <span class="equal-credit__divider" aria-hidden="true"></span>
+            <a class="equal-credit__item" href="https://oroindia.com" rel="noopener">Powered by Oroindia.com</a>
+          </div>
+          <p class="footer-note">Static Cultural Magazine Edition · Relative-link archival build</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

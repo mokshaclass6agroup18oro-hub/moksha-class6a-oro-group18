@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Festival Archive — Traditional Telangana Festivals Hub</title>
+    <meta
+      name="description"
+      content="Explore eight illustrated Telangana festival dossiers with smooth filter tabs, cultural notes, seasonal kitchens, and a personal saved reading list."
+    />
+    <meta property="og:title" content="Festival Archive — Traditional Telangana Festivals Hub" />
+    <meta
+      property="og:description"
+      content="Explore eight illustrated Telangana festival dossiers with smooth filter tabs, cultural notes, seasonal kitchens, and a personal saved reading list."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="index.html">Telangana Festivals Hub</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="festivals.html" aria-current="page">Festivals</a>
+          <a class="nav-link" href="trivia.html">Trivia</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-primary" href="trivia.html">Take the Quiz</a>
+          <button
+            type="button"
+            class="nav-toggle"
+            data-nav-toggle
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Open navigation menu"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mobile-menu" data-mobile-menu aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="festivals.html" aria-current="page">Festivals</a>
+        <a href="trivia.html">Trivia</a>
+        <a href="about.html">About</a>
+        <a class="btn btn-primary" href="trivia.html">Take the Quiz</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <span class="kicker">Curated Catalogue · Eight Traditions</span>
+          <h1 class="page-hero__title">The Living Festival Archive</h1>
+          <p class="page-hero__lead">
+            Filter the Deccan calendar by theme below. Open any dossier to read tabbed field notes covering rituals, seasonal dishes, folk songs, and where each celebration gathers in Telangana.
+          </p>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="container">
+          <div class="archive-toolbar">
+            <div class="tablist" role="tablist" aria-label="Filter festivals by theme">
+              <button type="button" class="tab-btn" role="tab" aria-selected="true" tabindex="0" data-filter-tab="all">
+                All Festivals
+              </button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-filter-tab="floral">
+                Floral &amp; Harvest
+              </button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-filter-tab="vow">
+                Goddess &amp; Vow
+              </button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-filter-tab="community">
+                Tribal &amp; Civic
+              </button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" tabindex="-1" data-filter-tab="light">
+                New Year &amp; Light
+              </button>
+            </div>
+
+            <div class="saved-summary">
+              <span class="tabular" data-saved-count>0 saved</span>
+              <button type="button" data-show-saved hidden>View saved</button>
+            </div>
+          </div>
+
+          <div class="archive-grid" data-archive-grid>
+            <!-- 1. Bathukamma -->
+            <article class="archive-card" data-festival-card data-festival-id="bathukamma" data-category="floral">
+              <div class="photo-frame photo-frame--card">
+                <img
+                  src="images/hero-bathukamma.jpg"
+                  alt="Conical Bathukamma floral stacks placed near glowing brass oil lamps along stone steps at dusk"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="photo-fallback"><span>Bathukamma</span></div>
+              </div>
+              <div class="archive-card__body">
+                <div class="meta-line">
+                  <span>01 · Floral &amp; Harvest</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Sept–Oct</span>
+                </div>
+                <h2 class="archive-card__title">Bathukamma</h2>
+                <p class="archive-card__summary">
+                  Nine days of wildflower towers stacked on flat brass plates, twilight folk circles beside village ponds, and seasonal rice offerings culminating on Saddula Bathukamma.
+                </p>
+                <div class="archive-card__actions">
+                  <button type="button" class="btn-text" data-open-dossier="bathukamma">Read dossier</button>
+                  <button type="button" class="save-btn" data-save-id="bathukamma" aria-pressed="false">Save to list</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. Bonalu -->
+            <article class="archive-card" data-festival-card data-festival-id="bonalu" data-category="vow">
+              <div class="photo-frame photo-frame--card">
+                <img
+                  src="images/bonalu.jpg"
+                  alt="Decorated terracotta bonam pot with turmeric, lime motifs, kumkum, fresh neem leaves, and an oil lamp on carved stone"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="photo-fallback"><span>Bonalu</span></div>
+              </div>
+              <div class="archive-card__body">
+                <div class="meta-line">
+                  <span>02 · Goddess &amp; Vow</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>July–Aug</span>
+                </div>
+                <h2 class="archive-card__title">Bonalu</h2>
+                <p class="archive-card__summary">
+                  Ashadam Sunday processions honouring Mahankali with sweetened jaggery rice carried in turmeric-painted pots crowned with fresh neem sprigs and flickering lamps.
+                </p>
+                <div class="archive-card__actions">
+                  <button type="button" class="btn-text" data-open-dossier="bonalu">Read dossier</button>
+                  <button type="button" class="save-btn" data-save-id="bonalu" aria-pressed="false">Save to list</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. Sammakka-Saralamma Jatara -->
+            <article class="archive-card" data-festival-card data-festival-id="sammakka" data-category="community">
+              <div class="photo-frame photo-frame--card">
+                <img
+                  src="images/sammakka-jatara.jpg"
+                  alt="Forest clearing adorned with tied threads, brass bells, marigold garlands, jaggery, and glowing earthen lamps at Medaram"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="photo-fallback"><span>Sammakka-Saralamma Jatara</span></div>
+              </div>
+              <div class="archive-card__body">
+                <div class="meta-line">
+                  <span>03 · Tribal &amp; Civic</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Biennial · Feb</span>
+                </div>
+                <h2 class="archive-card__title">Sammakka-Saralamma Jatara</h2>
+                <p class="archive-card__summary">
+                  Held under tall teak trees at Medaram in Mulugu district, this monumental Koya pilgrimage remembers a courageous mother and daughter with offerings of golden jaggery.
+                </p>
+                <div class="archive-card__actions">
+                  <button type="button" class="btn-text" data-open-dossier="sammakka">Read dossier</button>
+                  <button type="button" class="save-btn" data-save-id="sammakka" aria-pressed="false">Save to list</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. Ugadi -->
+            <article class="archive-card" data-festival-card data-festival-id="ugadi" data-category="light">
+              <div class="photo-frame photo-frame--card">
+                <img
+                  src="images/ugadi.jpg"
+                  alt="Brass bowl of Ugadi Pachadi with neem flowers, raw mango cubes, jaggery, tamarind, and jasmine on Pochampally ikat fabric"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="photo-fallback"><span>Ugadi</span></div>
+              </div>
+              <div class="archive-card__body">
+                <div class="meta-line">
+                  <span>04 · New Year &amp; Light</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>March–April</span>
+                </div>
+                <h2 class="archive-card__title">Ugadi</h2>
+                <p class="archive-card__summary">
+                  The Deccan lunisolar New Year greeted with mango-leaf toranams, six-flavour Ugadi Pachadi, sweet bobbatlu, and evening Panchanga almanac readings.
+                </p>
+                <div class="archive-card__actions">
+                  <button type="button" class="btn-text" data-open-dossier="ugadi">Read dossier</button>
+                  <button type="button" class="save-btn" data-save-id="ugadi" aria-pressed="false">Save to list</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. Dasara & Alai Balai -->
+            <article class="archive-card" data-festival-card data-festival-id="dasara" data-category="community">
+              <div class="photo-frame photo-frame--card">
+                <img
+                  src="images/alai-balai.jpg"
+                  alt="Twilight Telangana stone courtyard glowing with rice-flour muggulu, marigolds, and clay oil lamps"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="photo-fallback"><span>Dasara &amp; Alai Balai</span></div>
+              </div>
+              <div class="archive-card__body">
+                <div class="meta-line">
+                  <span>05 · Tribal &amp; Civic</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Sept–Oct</span>
+                </div>
+                <h2 class="archive-card__title">Dasara &amp; Alai Balai</h2>
+                <p class="archive-card__summary">
+                  Following Bathukamma, Telangana marks Vijayadashami with twilight jammi leaf exchanges and warm Alai Balai embraces celebrating friendship across every community.
+                </p>
+                <div class="archive-card__actions">
+                  <button type="button" class="btn-text" data-open-dossier="dasara">Read dossier</button>
+                  <button type="button" class="save-btn" data-save-id="dasara" aria-pressed="false">Save to list</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. Deepavali & Nagula Chavithi (Custom SVG Emblem Plate) -->
+            <article class="archive-card" data-festival-card data-festival-id="deepavali" data-category="light">
+              <div class="archive-card__art archive-card__art--turmeric">
+                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M32 10c4 7 7 10 7 16a7 7 0 1 1-14 0c0-6 3-9 7-16Z" fill="currentColor" fill-opacity="0.18" />
+                  <path d="M10 38h44c-2 10-11 16-22 16s-20-6-22-16Z" />
+                  <path d="M16 44h32" />
+                  <line x1="8" y1="58" x2="56" y2="58" stroke-opacity="0.45" />
+                </svg>
+                <span class="archive-card__art-caption">Plate VI — Hand-thrown terracotta pramida &amp; sesame flame</span>
+              </div>
+              <div class="archive-card__body">
+                <div class="meta-line">
+                  <span>06 · New Year &amp; Light</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Oct–Nov</span>
+                </div>
+                <h2 class="archive-card__title">Deepavali &amp; Nagula Chavithi</h2>
+                <p class="archive-card__summary">
+                  Rows of soaked clay lamps burning sesame oil line rooftops and basalt steps in Kartika, paired with handmade chimmili and quiet early-morning ecological observances.
+                </p>
+                <div class="archive-card__actions">
+                  <button type="button" class="btn-text" data-open-dossier="deepavali">Read dossier</button>
+                  <button type="button" class="save-btn" data-save-id="deepavali" aria-pressed="false">Save to list</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 7. Sankranti & Bhogi (Custom SVG Emblem Plate) -->
+            <article class="archive-card" data-festival-card data-festival-id="sankranti" data-category="floral">
+              <div class="archive-card__art archive-card__art--neem">
+                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <polygon points="32,8 52,28 32,48 12,28" fill="currentColor" fill-opacity="0.14" />
+                  <line x1="32" y1="8" x2="32" y2="48" />
+                  <path d="M12 28c12-6 28-6 40 0" />
+                  <polygon points="32,48 25,58 39,58" />
+                </svg>
+                <span class="archive-card__art-caption">Plate VII — Winter harvest kite &amp; diamond muggu geometry</span>
+              </div>
+              <div class="archive-card__body">
+                <div class="meta-line">
+                  <span>07 · Floral &amp; Harvest</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>January 13–16</span>
+                </div>
+                <h2 class="archive-card__title">Sankranti &amp; Bhogi</h2>
+                <p class="archive-card__summary">
+                  Three unhurried harvest days of Bhogi bonfires, bright rice-flour muggulu, paper kites riding January winds, cattle gratitude on Kanuma, and crisp sakinalu spirals.
+                </p>
+                <div class="archive-card__actions">
+                  <button type="button" class="btn-text" data-open-dossier="sankranti">Read dossier</button>
+                  <button type="button" class="save-btn" data-save-id="sankranti" aria-pressed="false">Save to list</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. Peerla Panduga & Sadar (Custom SVG Emblem Plate) -->
+            <article class="archive-card" data-festival-card data-festival-id="peerla" data-category="community">
+              <div class="archive-card__art">
+                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M12 52V28c0-9 11-12 20-20 9 8 20 11 20 20v24" fill="currentColor" fill-opacity="0.1" />
+                  <path d="M20 52V32c0-6 6-9 12-15 6 6 12 9 12 15v20" />
+                  <line x1="8" y1="52" x2="56" y2="52" />
+                </svg>
+                <span class="archive-card__art-caption">Plate VIII — Shared courtyard arch &amp; plural Deccan procession motif</span>
+              </div>
+              <div class="archive-card__body">
+                <div class="meta-line">
+                  <span>08 · Tribal &amp; Civic</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Regional Cycles</span>
+                </div>
+                <h2 class="archive-card__title">Peerla Panduga &amp; Sadar</h2>
+                <p class="archive-card__summary">
+                  Shared neighbourhood traditions blending Telugu folk verses, rose-scented sharbat, and Hyderabad’s post-Deepavali agrarian Sadar parade honouring livestock and harmony.
+                </p>
+                <div class="archive-card__actions">
+                  <button type="button" class="btn-text" data-open-dossier="peerla">Read dossier</button>
+                  <button type="button" class="save-btn" data-save-id="peerla" aria-pressed="false">Save to list</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="archive-empty" data-archive-empty hidden>
+            <p class="prose" style="margin-inline: auto;">
+              No festivals match this view right now. Switch back to All Festivals or bookmark entries to build your reading list.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Interactive Editorial Reading Dossier Modal with Smooth Inner Tab Fades -->
+    <div
+      class="dossier-backdrop"
+      data-dossier-backdrop
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="dossier-modal-title"
+    >
+      <div class="dossier-dialog" data-tab-group>
+        <div class="dossier-header">
+          <div>
+            <span class="kicker" data-dossier-kicker>Festival Dossier</span>
+            <h2 class="dossier-title" id="dossier-modal-title" data-dossier-title>Bathukamma</h2>
+            <div class="meta-line" style="margin-top: 0.35rem;" data-dossier-meta></div>
+          </div>
+          <button type="button" class="dossier-close" data-dossier-close aria-label="Close festival dossier">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18" />
+              <line x1="18" y1="6" x2="6" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="dossier-body">
+          <div data-dossier-media></div>
+
+          <div class="tablist tablist--compact" role="tablist" aria-label="Dossier chapters" data-tablist="dossier">
+            <button type="button" class="tab-btn" role="tab" id="dtab-overview" aria-selected="true" aria-controls="dpanel-overview" tabindex="0">
+              Overview
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="dtab-rituals" aria-selected="false" aria-controls="dpanel-rituals" tabindex="-1">
+              Rituals &amp; Offerings
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="dtab-kitchen" aria-selected="false" aria-controls="dpanel-kitchen" tabindex="-1">
+              Kitchen &amp; Song
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="dtab-witness" aria-selected="false" aria-controls="dpanel-witness" tabindex="-1">
+              Where to Witness
+            </button>
+          </div>
+
+          <div id="dpanel-overview" class="tab-panel is-visible" role="tabpanel" aria-labelledby="dtab-overview" data-tab-panel="dossier">
+            <div data-dossier-overview></div>
+          </div>
+
+          <div id="dpanel-rituals" class="tab-panel" role="tabpanel" aria-labelledby="dtab-rituals" data-tab-panel="dossier" hidden>
+            <ul class="dossier-list" data-dossier-rituals></ul>
+          </div>
+
+          <div id="dpanel-kitchen" class="tab-panel" role="tabpanel" aria-labelledby="dtab-kitchen" data-tab-panel="dossier" hidden>
+            <ul class="dossier-list" data-dossier-kitchen></ul>
+          </div>
+
+          <div id="dpanel-witness" class="tab-panel" role="tabpanel" aria-labelledby="dtab-witness" data-tab-panel="dossier" hidden>
+            <ul class="dossier-list" data-dossier-witness></ul>
+          </div>
+        </div>
+
+        <div class="dossier-footer">
+          <button type="button" class="btn btn-outline" data-dossier-save aria-pressed="false">Save to reading list</button>
+          <a class="btn-text" href="trivia.html">Quiz yourself on these traditions</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-brand__title">Traditional Telangana Festivals Hub</div>
+            <p>
+              An editorial cultural magazine celebrating Telangana’s living calendar, folk songs, seasonal cuisine, and shared civic warmth.
+            </p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="festivals.html">Festivals</a>
+            <a href="trivia.html">Trivia</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-colophon">
+          <div class="equal-credit equal-credit--centered" aria-label="Equal project credits">
+            <span class="equal-credit__item">CMR School, Kundapally</span>
+            <span class="equal-credit__divider" aria-hidden="true"></span>
+            <a class="equal-credit__item" href="https://oroindia.com" rel="noopener">Powered by Oroindia.com</a>
+          </div>
+          <p class="footer-note">Static Cultural Magazine Edition · Relative-link archival build</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
